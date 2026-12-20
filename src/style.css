@@ -54,7 +54,8 @@ body {
   line-height: 1.02;
   margin: 0 0 18px;
   letter-spacing: -0.02em;
-  max-width: 16ch;
+  max-width: 22ch;
+  text-wrap: balance;
 }
 .hero-lede { font-size: 18px; color: var(--muted); max-width: 70ch; margin: 0 0 24px; }
 .hero-lede em { color: var(--ink); font-style: italic; }
