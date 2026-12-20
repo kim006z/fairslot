@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fairslot — whose 2 a.m. is it?</title>
+  <meta name="description" content="Fairslot scores every all-free meeting slot by whose local clock pays for it, then plans a weekly series that keeps the worst-hit person's cost as low as possible.">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <span class="brand"><span class="brand-mark" aria-hidden="true"></span>Fairslot</span>
+      <span class="brand-tag">fair meeting times across time zones</span>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <h1>Whose 2&nbsp;a.m. is it?</h1>
+      <p class="hero-lede">A student team spans four time zones. The overlap grid is all green at 10:00 UTC — and it is 05:00 in Toronto. Fairslot scores every all-free slot by <em>who actually pays</em> (comfortable, shoulder, late night, sleep hours), then plans a weekly series that keeps the worst-hit person’s total as low as possible.</p>
+      <div class="scenarios" id="scenarios" role="group" aria-label="Sample teams"></div>
+    </section>
+
+    <div id="app" aria-live="polite"></div>
+
+    <section class="method">
+      <h2>How the cost is scored</h2>
+      <ul class="legend-list">
+        <li><span class="chip comfort">comfortable · 0</span> weekday 09:00–18:00 local</li>
+        <li><span class="chip shoulder">shoulder · 2</span> weekday 07:00–09:00 and 18:00–22:00 local</li>
+        <li><span class="chip late">late night · 5</span> weekday 22:00–24:00 local</li>
+        <li><span class="chip night">sleep hours · 8</span> 00:00–07:00 local</li>
+        <li>weekends add <strong>+2</strong> to whatever class the hour is in.</li>
+      </ul>
+      <p class="method-note">The cost is averaged over the minutes of the slot, so a 60-minute slot that crosses 09:00 or midnight gets its true average. Time-zone offsets come from the browser’s IANA database (<code>Intl</code>), so DST changes are handled. Nothing leaves the page: no server, no accounts, no network calls.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <span>Fairslot · MIT licence · <a href="https://github.com/kim006z/fairslot">github.com/kim006z/fairslot</a></span>
+      <span>Deterministic engine · <span id="test-count">112</span> tests · runs entirely in your browser</span>
+    </div>
+  </footer>
+
+  <script type="module" src="src/app.mjs"></script>
+</body>
+</html>

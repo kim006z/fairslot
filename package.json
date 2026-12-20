@@ -1,0 +1,10 @@
+{
+  "name": "fairslot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fair meeting-time planner for student teams across time zones",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
