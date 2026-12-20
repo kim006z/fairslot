@@ -69,5 +69,5 @@ The second lesson is that time zones are data, not arithmetic. Leaning on the pl
 
 - Live: https://kim006z.github.io/fairslot/
 - Source: https://github.com/kim006z/fairslot
-- Demo video: https://youtu.be/PLACEHOLDER
+- Demo video: https://youtu.be/qggGi3OFn-g
 - Team: KIM JUNGHYUN (solo, College/University division) — Seoul, South Korea

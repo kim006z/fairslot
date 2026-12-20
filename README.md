@@ -6,7 +6,7 @@ every all-free slot by **who actually pays** (comfortable, shoulder, late night,
 plus a weekend surcharge), then plans the weekly series that keeps the **worst-hit person's total as
 low as possible**.
 
-Live: https://kim006z.github.io/fairslot/ · Source: https://github.com/kim006z/fairslot
+Live: https://kim006z.github.io/fairslot/ · Source: https://github.com/kim006z/fairslot · Demo: https://youtu.be/qggGi3OFn-g
 
 ## The problem, in one table
 
